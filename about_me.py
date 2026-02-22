@@ -1,0 +1,5 @@
+print("My name is Muslima")
+print("I like reading more than watching movies")
+print("I also like nature")
+print("It's hard to work on things that I find unbeneficial or uninteresting")
+print("My faourite season is coming!")
